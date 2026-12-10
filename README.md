@@ -6,7 +6,7 @@ A very simple support bot that replies based on keywords.
 
 
 
-Run it with `python3 chatbot.py` and type `quit` to exit.
+Run it with `py chatbot.py` and type `quit` to exit.
 
 
 
